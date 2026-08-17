@@ -38,7 +38,7 @@ Stage 4: Modeling           →  outputs/figures/*.png, outputs/model_metrics.js
 
 Each stage can be re-run independently once the previous stage's output exists:
 ```bash
-pip install pandas numpy scikit-learn matplotlib
+pip install -r requirements.txt
 python src/db/load_data.py
 python src/features/feature_engineer.py
 python src/models/train.py
