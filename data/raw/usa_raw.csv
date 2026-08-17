@@ -1,0 +1,5 @@
+city,metro_area_official_name,country,unemployment_rate_pct,unemployment_period,median_household_income_usd,income_year,population_metro,population_year,granularity,source_notes
+New York City,New York-Newark-Jersey City,USA,5.3,June 2026,103166,2024 ACS (nowcast to Mar 2026),19754000,2025,city/metro,"Unemployment: NYC seasonally adjusted rate (NY DOL/BLS). Income: Census ACS nowcasted. Population: NY-Newark-Jersey City MSA"
+Los Angeles,Los Angeles-Long Beach-Anaheim,USA,4.8,June 2026 (NSA),101268,2024 ACS (nowcast to Mar 2026),13012469,2025,metro,"Unemployment: BLS LAUS metro table, not seasonally adjusted. Income: Census ACS nowcasted."
+San Francisco,San Francisco-Oakland-Fremont,USA,3.6,June 2026 (NSA),141277,2024 ACS (nowcast to Mar 2026),3363000,2025,metro,"Unemployment: BLS LAUS metro table, not seasonally adjusted. Income: Census ACS nowcasted."
+Seattle,Seattle-Tacoma-Bellevue,USA,5.0,June 2026 (NSA),114804,2024 ACS (nowcast to Mar 2026),3581000,2025,metro,"Unemployment: USAFacts/BLS. Income: Census ACS nowcasted."

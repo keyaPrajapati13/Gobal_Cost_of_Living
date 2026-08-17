@@ -1,0 +1,276 @@
+{
+  "Linear Regression": {
+    "loo_r2": 0.46145968553940153,
+    "loo_mae": 17.612459941603607,
+    "feature_importance": {
+      "log_population": 1.3876995646621948,
+      "unemployment_rate_pct": 2.2778233107644335,
+      "avg_annual_income_ppp_usd": 0.0007016080224739873
+    },
+    "per_city_predictions": [
+      {
+        "city_name": "Manchester",
+        "actual_col_index": 70.0,
+        "predicted_col_index": 40.34660573219509,
+        "residual": 29.653394267804913,
+        "abs_error": 29.653394267804913
+      },
+      {
+        "city_name": "Bangalore",
+        "actual_col_index": 21.9,
+        "predicted_col_index": 48.9387482099541,
+        "residual": -27.0387482099541,
+        "abs_error": 27.0387482099541
+      },
+      {
+        "city_name": "Hyderabad",
+        "actual_col_index": 21.7,
+        "predicted_col_index": 46.02340638576976,
+        "residual": -24.32340638576976,
+        "abs_error": 24.32340638576976
+      },
+      {
+        "city_name": "Mumbai",
+        "actual_col_index": 26.3,
+        "predicted_col_index": 48.83609666459526,
+        "residual": -22.53609666459526,
+        "abs_error": 22.53609666459526
+      },
+      {
+        "city_name": "Ahmedabad",
+        "actual_col_index": 21.2,
+        "predicted_col_index": 43.2966172019016,
+        "residual": -22.096617201901598,
+        "abs_error": 22.096617201901598
+      },
+      {
+        "city_name": "London",
+        "actual_col_index": 87.5,
+        "predicted_col_index": 65.94916790636245,
+        "residual": 21.550832093637553,
+        "abs_error": 21.550832093637553
+      },
+      {
+        "city_name": "Tokyo",
+        "actual_col_index": 54.2,
+        "predicted_col_index": 33.75075606730498,
+        "residual": 20.449243932695026,
+        "abs_error": 20.449243932695026
+      },
+      {
+        "city_name": "Paris",
+        "actual_col_index": 78.6,
+        "predicted_col_index": 58.84135512036822,
+        "residual": 19.758644879631774,
+        "abs_error": 19.758644879631774
+      },
+      {
+        "city_name": "San Francisco",
+        "actual_col_index": 97.6,
+        "predicted_col_index": 117.07295015900777,
+        "residual": -19.47295015900778,
+        "abs_error": 19.47295015900778
+      },
+      {
+        "city_name": "Sydney",
+        "actual_col_index": 75.1,
+        "predicted_col_index": 57.391434404537165,
+        "residual": 17.70856559546283,
+        "abs_error": 17.70856559546283
+      },
+      {
+        "city_name": "Melbourne",
+        "actual_col_index": 70.8,
+        "predicted_col_index": 54.04546592213383,
+        "residual": 16.754534077866168,
+        "abs_error": 16.754534077866168
+      },
+      {
+        "city_name": "New York City",
+        "actual_col_index": 100.0,
+        "predicted_col_index": 83.44522831209883,
+        "residual": 16.554771687901166,
+        "abs_error": 16.554771687901166
+      },
+      {
+        "city_name": "Seoul",
+        "actual_col_index": 68.2,
+        "predicted_col_index": 53.16919879570882,
+        "residual": 15.03080120429118,
+        "abs_error": 15.03080120429118
+      },
+      {
+        "city_name": "Berlin",
+        "actual_col_index": 70.0,
+        "predicted_col_index": 83.68931442676762,
+        "residual": -13.689314426767623,
+        "abs_error": 13.689314426767623
+      },
+      {
+        "city_name": "Dubai",
+        "actual_col_index": 61.8,
+        "predicted_col_index": 73.78267422303955,
+        "residual": -11.982674223039552,
+        "abs_error": 11.982674223039552
+      },
+      {
+        "city_name": "Singapore",
+        "actual_col_index": 87.7,
+        "predicted_col_index": 94.88081559538452,
+        "residual": -7.180815595384516,
+        "abs_error": 7.180815595384516
+      },
+      {
+        "city_name": "Seattle",
+        "actual_col_index": 90.3,
+        "predicted_col_index": 96.19164593318648,
+        "residual": -5.891645933186481,
+        "abs_error": 5.891645933186481
+      },
+      {
+        "city_name": "Los Angeles",
+        "actual_col_index": 81.5,
+        "predicted_col_index": 86.85122240996765,
+        "residual": -5.351222409967647,
+        "abs_error": 5.351222409967647
+      }
+    ]
+  },
+  "Random Forest": {
+    "loo_r2": 0.7327519605224169,
+    "loo_mae": 10.168651862874777,
+    "feature_importance": {
+      "log_population": 0.05056887162271212,
+      "unemployment_rate_pct": 0.05396816439055558,
+      "avg_annual_income_ppp_usd": 0.8954629639867323
+    },
+    "per_city_predictions": [
+      {
+        "city_name": "Tokyo",
+        "actual_col_index": 54.2,
+        "predicted_col_index": 25.990500000000058,
+        "residual": 28.209499999999945,
+        "abs_error": 28.209499999999945
+      },
+      {
+        "city_name": "Bangalore",
+        "actual_col_index": 21.9,
+        "predicted_col_index": 49.731812301587325,
+        "residual": -27.831812301587327,
+        "abs_error": 27.831812301587327
+      },
+      {
+        "city_name": "Dubai",
+        "actual_col_index": 61.8,
+        "predicted_col_index": 84.3733,
+        "residual": -22.573300000000003,
+        "abs_error": 22.573300000000003
+      },
+      {
+        "city_name": "New York City",
+        "actual_col_index": 100.0,
+        "predicted_col_index": 82.20256666666664,
+        "residual": 17.79743333333336,
+        "abs_error": 17.79743333333336
+      },
+      {
+        "city_name": "San Francisco",
+        "actual_col_index": 97.6,
+        "predicted_col_index": 83.6140722222221,
+        "residual": 13.985927777777889,
+        "abs_error": 13.985927777777889
+      },
+      {
+        "city_name": "London",
+        "actual_col_index": 87.5,
+        "predicted_col_index": 74.15052996031754,
+        "residual": 13.349470039682458,
+        "abs_error": 13.349470039682458
+      },
+      {
+        "city_name": "Los Angeles",
+        "actual_col_index": 81.5,
+        "predicted_col_index": 90.22061071428567,
+        "residual": -8.72061071428567,
+        "abs_error": 8.72061071428567
+      },
+      {
+        "city_name": "Hyderabad",
+        "actual_col_index": 21.7,
+        "predicted_col_index": 30.352264285714277,
+        "residual": -8.652264285714278,
+        "abs_error": 8.652264285714278
+      },
+      {
+        "city_name": "Berlin",
+        "actual_col_index": 70.0,
+        "predicted_col_index": 78.5284583333334,
+        "residual": -8.528458333333404,
+        "abs_error": 8.528458333333404
+      },
+      {
+        "city_name": "Ahmedabad",
+        "actual_col_index": 21.2,
+        "predicted_col_index": 28.671222619047576,
+        "residual": -7.471222619047577,
+        "abs_error": 7.471222619047577
+      },
+      {
+        "city_name": "Seoul",
+        "actual_col_index": 68.2,
+        "predicted_col_index": 75.2554083333333,
+        "residual": -7.055408333333304,
+        "abs_error": 7.055408333333304
+      },
+      {
+        "city_name": "Mumbai",
+        "actual_col_index": 26.3,
+        "predicted_col_index": 31.84291111111101,
+        "residual": -5.54291111111101,
+        "abs_error": 5.54291111111101
+      },
+      {
+        "city_name": "Sydney",
+        "actual_col_index": 75.1,
+        "predicted_col_index": 70.17222380952377,
+        "residual": 4.927776190476223,
+        "abs_error": 4.927776190476223
+      },
+      {
+        "city_name": "Paris",
+        "actual_col_index": 78.6,
+        "predicted_col_index": 75.93360952380955,
+        "residual": 2.6663904761904433,
+        "abs_error": 2.6663904761904433
+      },
+      {
+        "city_name": "Singapore",
+        "actual_col_index": 87.7,
+        "predicted_col_index": 85.38019999999987,
+        "residual": 2.3198000000001286,
+        "abs_error": 2.3198000000001286
+      },
+      {
+        "city_name": "Manchester",
+        "actual_col_index": 70.0,
+        "predicted_col_index": 68.57136309523813,
+        "residual": 1.4286369047618734,
+        "abs_error": 1.4286369047618734
+      },
+      {
+        "city_name": "Melbourne",
+        "actual_col_index": 70.8,
+        "predicted_col_index": 71.95863333333337,
+        "residual": -1.1586333333333698,
+        "abs_error": 1.1586333333333698
+      },
+      {
+        "city_name": "Seattle",
+        "actual_col_index": 90.3,
+        "predicted_col_index": 89.48382222222227,
+        "residual": 0.8161777777777246,
+        "abs_error": 0.8161777777777246
+      }
+    ]
+  }
+}

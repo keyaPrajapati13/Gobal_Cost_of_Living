@@ -1,0 +1,19 @@
+city,country,cost_of_living_index,rent_index,col_plus_rent_index,groceries_index,restaurant_price_index,local_purchasing_power_index
+New York City,USA,100.0,100.0,100.0,100.0,100.0,100.0
+San Francisco,USA,97.6,80.5,90.0,103.2,109.2,151.0
+Seattle,USA,90.3,60.2,76.9,98.0,95.8,165.0
+Los Angeles,USA,81.5,64.6,74.0,87.1,88.2,117.0
+Singapore,Singapore,87.7,73.1,81.2,77.3,55.5,105.5
+London,UK,87.5,70.1,79.7,68.9,89.7,117.5
+Paris,France,78.6,43.5,62.9,77.9,75.2,118.0
+Sydney,Australia,75.1,53.8,65.6,79.2,69.6,117.1
+Manchester,UK,70.0,40.1,56.7,67.8,75.3,114.1
+Berlin,Germany,70.0,36.2,54.9,63.0,68.1,126.1
+Seoul,South Korea,68.2,23.0,48.0,81.4,42.6,130.0
+Melbourne,Australia,70.8,39.7,56.9,79.5,66.7,144.0
+Dubai,UAE,61.8,56.9,59.6,46.7,66.8,131.3
+Tokyo,Japan,54.2,25.8,41.5,62.9,35.4,117.8
+Mumbai,India,26.3,18.5,22.9,25.8,24.6,61.2
+Bangalore,India,21.9,9.4,16.4,25.4,19.0,116.6
+Hyderabad,India,21.7,6.3,14.9,23.8,19.7,154.4
+Ahmedabad,India,21.2,4.4,13.7,24.0,20.3,67.4
