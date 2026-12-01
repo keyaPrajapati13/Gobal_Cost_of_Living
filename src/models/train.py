@@ -9,11 +9,12 @@ the small sample size (18 cities), and saves:
 
 Feature selection note: cost_of_living_index is the target. We
 deliberately EXCLUDE rent_index, groceries_index, restaurant_price_index,
-and local_purchasing_power_index from the feature set - these are
-themselves sub-components Numbeo uses to build the cost_of_living_index,
-so including them would be leakage (predicting the index from its own
-ingredients). We also exclude income_to_col_ratio for the same reason -
-it was computed by dividing by cost_of_living_index in Stage 3.
+and local_purchasing_power_index from the feature set - these come from
+the same crowdsourced Numbeo price survey as the target (groceries and
+restaurant prices feed the cost_of_living_index directly; rent has its own
+index but tracks the same price levels), so predicting one from the others
+would be circular. We also exclude income_to_col_ratio, which is directly
+derived from the target: it divides by cost_of_living_index in Stage 3.
 
 The only genuinely independent economic signals we have are: population,
 unemployment rate, and income. That's a small feature set for 18 rows,
